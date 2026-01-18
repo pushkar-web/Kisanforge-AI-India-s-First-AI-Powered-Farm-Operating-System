@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "154739866044",
+    "project_id": "kisanfor",
+    "storage_bucket": "kisanfor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154739866044:android:efff37f5d8e6f8aee953b9",
+        "android_client_info": {
+          "package_name": "com.example.kisanforge_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "154739866044-1g7b90fqgqpu2pvlkn8es7f9guemshgj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.kisanforge_ai",
+            "certificate_hash": "b8cdfbcc08a346d26ef80b7ca52a70d4faf51ca1"
+          }
+        },
+        {
+          "client_id": "154739866044-0psdndg6id69d7gf76t4sl0eke48kt2f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjwC25h-hvIhQq8RoVWySvctPG2VNLlS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "154739866044-0psdndg6id69d7gf76t4sl0eke48kt2f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

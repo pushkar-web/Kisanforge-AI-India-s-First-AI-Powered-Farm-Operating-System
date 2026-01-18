@@ -1,0 +1,40 @@
+[ΓêÜ] Flutter (Channel stable, 3.38.6, on Microsoft Windows [Version 10.0.27818.1000], locale en-US) [1,142ms]
+    ΓÇó Flutter version 3.38.6 on channel stable at C:\flutter
+    ΓÇó Upstream repository https://github.com/flutter/flutter.git
+    ΓÇó Framework revision 8b87286849 (10 days ago), 2026-01-08 10:49:17 -0800
+    ΓÇó Engine revision 78fc3012e4
+    ΓÇó Dart version 3.10.7
+    ΓÇó DevTools version 2.51.1
+    ΓÇó Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging
+
+[ΓêÜ] Windows Version (11 Home Insider Preview Single Language 64-bit, Dev, 2009) [5.7s]
+
+[ΓêÜ] Android toolchain - develop for Android devices (Android SDK version 35.0.0) [7.7s]
+    ΓÇó Android SDK at D:\Android\sdk
+    ΓÇó Emulator version 35.4.9.0 (build_id 13025442) (CL:N/A)
+    ΓÇó Platform android-36, build-tools 35.0.0
+    ΓÇó ANDROID_HOME = D:\Android\sdk
+    ΓÇó Java binary at: C:\Program Files\Android\Android Studio\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    ΓÇó Java version OpenJDK Runtime Environment (build 21.0.7+-13880790-b1038.58)
+    ΓÇó All Android licenses accepted.
+
+[ΓêÜ] Chrome - develop for the web [486ms]
+    ΓÇó Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[ΓêÜ] Visual Studio - develop Windows apps (Visual Studio Community 2022 17.8.5) [484ms]
+    ΓÇó Visual Studio at C:\Program Files\Microsoft Visual Studio\2022\Community
+    ΓÇó Visual Studio Community 2022 version 17.8.34511.84
+    ΓÇó Windows 10 SDK version 10.0.22621.0
+
+[ΓêÜ] Connected device (3 available) [1,462ms]
+    ΓÇó Windows (desktop) ΓÇó windows ΓÇó windows-x64    ΓÇó Microsoft Windows [Version 10.0.27818.1000]
+    ΓÇó Chrome (web)      ΓÇó chrome  ΓÇó web-javascript ΓÇó Google Chrome 143.0.7499.193
+    ΓÇó Edge (web)        ΓÇó edge    ΓÇó web-javascript ΓÇó Microsoft Edge 143.0.3650.139
+    ! Device emulator-5554 is offline.
+
+[ΓêÜ] Network resources [1,569ms]
+    ΓÇó All expected network resources are available.
+
+ΓÇó No issues found!
